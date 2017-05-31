@@ -10,3 +10,6 @@ To install OpenCV3 on Python 3.6 ; Anaconda 4.4.0
 conda install -y -c conda-forge opencv
 
 ![Import Error](https://github.com/VamsiKavety/OpenCV_Python/blob/master/opencv%20on%20python.PNG)
+
+
+![Solution](https://github.com/VamsiKavety/OpenCV_Python/blob/master/opencv%20on%20python2.PNG)
